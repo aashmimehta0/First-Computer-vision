@@ -1,0 +1,23 @@
+My Small Start in Computer Vision
+
+This is my first small step into computer vision. I am a second-year B.Tech student, still learning, and I wanted to see how a computer "reads" an image.
+
+What it does
+edges.py takes a photo and:
+Converts it to grayscale
+Blurs it to reduce small, noisy details
+Finds the edges using the Canny method
+
+How to run
+Install OpenCV:
+pip install opencv-python
+Put an image named photo.jpg in the same folder as edges.py.
+Run:
+python edges.py
+Click a picture window and press any key to close.
+
+What I learned
+An image is a grid of numbers
+Lower Canny thresholds (30, 80) show more edges, including noise
+Higher thresholds show fewer, stronger edges
+Blurring first removes many tiny lines
